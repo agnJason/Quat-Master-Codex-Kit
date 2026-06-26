@@ -1,0 +1,66 @@
+# macOS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+backend/venv/
+project/backend/venv/
+venv/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+project/frontend/node_modules/
+.next/
+frontend/.next/
+project/frontend/.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Local env and credentials
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+project/backend/.env
+project/frontend/.env.local
+
+# Local Codex / agent state
+.codex/
+.agents/
+.claude/
+
+# Runtime DB artifacts
+data/
+chat_history/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+*.db.gz
+
+# Logs and temp outputs
+*.log
+logs/
+tmp/
+temp/
+project/backend/data/agent_logs/
+project/backend/data/auction_log/
+project/backend/data/ema_t_live_evidence*.jsonl
+project/backend/data/ema_t_quote_feed*.log
+project/backend/data/remaining_batch_*.txt
+project/backend/data/unclassified_batch_*.txt
+project/backend/data/classified_result_*.json
+project/backend/data/last_batch_*.txt
+project/backend/data/final_batch_*.txt
